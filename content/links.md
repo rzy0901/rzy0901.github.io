@@ -10,21 +10,19 @@ If you like my theme, take a look at: [How to use this website?](/post/usage/)
 Collections of [Tags]({{% rooturl %}}tags/) and [Categories]({{% rooturl %}}categories/) for my technical blogs.
 
 Website status (It takes several seconds to show):
-<!-- cluster Map 搞笑的，加载太慢了 -->
-<!-- <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=a&t=tt&d=KNhUkfBz0L7ehCNZBExvsbzI3i4WYHNo7km8lQI9Cuc'></script> -->
 
 <center>
 <table>
 <thead>
   <tr>
-    <th><a href='https://rzy0901.github.io'>https://rzy0901.github.io</a></th>
-    <th><a href='https://renzhenyu.site'>https://renzhenyu.site</a></th>
+    <th><a href="https://rzy0901.github.io">https://rzy0901.github.io</a></th>
+    <th><a href="https://renzhenyu.site">https://renzhenyu.site</a></th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td><center><a href='https://clustrmaps.com/site/1bp0e'  title='Visit tracker'><img src='//clustrmaps.com/map_v2.png?cl=ffffff&w=300&t=tt&d=KNhUkfBz0L7ehCNZBExvsbzI3i4WYHNo7km8lQI9Cuc&co=2d78ad&ct=ffffff' class='disable-fancybox'/></a></center></td>
-    <td><center><a href='https://clustrmaps.com/site/1by14'  title='Visit tracker'><img src='//clustrmaps.com/map_v2.png?cl=ffffff&w=300&t=tt&d=KXkixfxWFTff9OPJwmnObEKPc0ffrs2k2uY3tM1UViE&co=2d78ad&ct=ffffff' class='disable-fancybox'/></a></center></td>
+    <td><center><script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=d2pytb3r24WXEqLTkp2g45ha0i1wLP-0tn4hDpQvjwY&cl=ffffff&w=a"></script><noscript><a href="https://mapmyvisitors.com/web/1c9xr" title="Visit tracker"><img src="https://mapmyvisitors.com/map.png?d=d2pytb3r24WXEqLTkp2g45ha0i1wLP-0tn4hDpQvjwY&cl=ffffff" class="disable-fancybox"></a></noscript></center></td>
+    <td><center><script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=Glh0uSnL_kGd-gwp0jpYbk_rDL_0BZM2nFdo_yJ58GE&cl=ffffff&w=a"></script><noscript><a href="https://mapmyvisitors.com/web/1c9xq" title="Visit tracker"><img src="https://mapmyvisitors.com/map.png?d=Glh0uSnL_kGd-gwp0jpYbk_rDL_0BZM2nFdo_yJ58GE&cl=ffffff" class="disable-fancybox"></a></noscript></center></td>
   </tr>
 </tbody>
 </table>
