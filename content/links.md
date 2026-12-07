@@ -22,7 +22,7 @@ Website status (It takes several seconds to show):
 <tbody>
   <tr>
     <td><center><script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=d2pytb3r24WXEqLTkp2g45ha0i1wLP-0tn4hDpQvjwY&cl=ffffff&w=a"></script><noscript><a href="https://mapmyvisitors.com/web/1c9xr" title="Visit tracker"><img src="https://mapmyvisitors.com/map.png?d=d2pytb3r24WXEqLTkp2g45ha0i1wLP-0tn4hDpQvjwY&cl=ffffff" class="disable-fancybox"></a></noscript></center></td>
-    <td><center><script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=Glh0uSnL_kGd-gwp0jpYbk_rDL_0BZM2nFdo_yJ58GE&cl=ffffff&w=a"></script><noscript><a href="https://mapmyvisitors.com/web/1c9xq" title="Visit tracker"><img src="https://mapmyvisitors.com/map.png?d=Glh0uSnL_kGd-gwp0jpYbk_rDL_0BZM2nFdo_yJ58GE&cl=ffffff" class="disable-fancybox"></a></noscript></center></td>
+    <td><center><a href="https://mapmyvisitors.com/web/1c9xq" title="Visit tracker"><img src="https://mapmyvisitors.com/map.png?d=Glh0uSnL_kGd-gwp0jpYbk_rDL_0BZM2nFdo_yJ58GE&cl=ffffff" class="disable-fancybox"></a></center></td>
   </tr>
 </tbody>
 </table>
