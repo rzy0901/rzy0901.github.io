@@ -13,6 +13,8 @@
         <h2 class="archive-name">{{ .Title }}</h2>
       </div>
     {{- end }}
+    {{ partial "translations.html" . }}
+    {{ with .Content }}<div class="post-content">{{ . }}</div>{{ end }}
   {{- end }}
 
   {{ range $paginator.Pages -}}
@@ -21,10 +23,12 @@
         {{ .Date.Format (.Site.Params.dateFormatToUse | default "2006-01-02") }}
       </span>
       <span class="archive-post-title">
+        {{ with .Params.version }}<strong>v{{ . }}</strong> · {{ end }}
         <a href="{{ .RelPermalink }}" class="archive-post-link">
           {{ .Title }}
         </a>
       </span>
+      {{ if and $.Params.devlog .Description }}<p class="devlog-intro">{{ .Description }}</p>{{ end }}
     </div>
   {{- end }}
 </section>

@@ -1,7 +1,7 @@
 {{- define "content" -}}
   <article class="post">
     <div class="post-content">
-      {{ .Content }}
+      {{ with .Content }}{{ . }}{{ else }}<div lang="en">{{ (index .Sites 0).Home.Content }}</div>{{ end }}
     </div>
   </article>
   <!-- <section id="posts" class="posts">

@@ -1,0 +1,11 @@
+{{ if .IsTranslated }}
+<nav class="translations" aria-label="{{ T "languages" }}">
+  {{ range .AllTranslations }}
+    {{ if eq .Lang $.Lang }}
+      <span lang="{{ .Lang }}" aria-current="page">{{ .Language.LanguageName }}</span>
+    {{ else }}
+      <a lang="{{ .Lang }}" hreflang="{{ .Lang }}" href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>
+    {{ end }}
+  {{ end }}
+</nav>
+{{ end }}

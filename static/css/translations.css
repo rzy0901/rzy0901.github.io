@@ -1,0 +1,23 @@
+.translations {
+  display: flex;
+  gap: .45em 1.15em;
+  flex-wrap: wrap;
+  align-items: baseline;
+  margin: .7em 0;
+  font-size: .92rem;
+}
+.translations a {
+  color: #526a80;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.translations [aria-current] { font-weight: 600; }
+.archive-post .translations { font-size: .82rem; margin: .25em 0; }
+.devlog-intro { margin: .4em 0; line-height: 1.6; }
+.post-toc { max-width: calc(50vw - 540px); }
+.bili-video { margin: 1.5em 0; text-align: center; }
+.bili-video iframe { display: block; border: 0; width: 100%; aspect-ratio: 16 / 9; }
+.bili-video figcaption { font-size: .9em; margin-top: .45em; }
+@media print {
+  .translations, .bili-video iframe { display: none; }
+}

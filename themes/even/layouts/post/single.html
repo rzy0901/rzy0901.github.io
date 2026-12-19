@@ -6,6 +6,7 @@
 
       <div class="post-meta">
         <span class="post-time"> {{ .Date.Format (.Site.Params.dateFormatToUse | default "2006-01-02") }} </span>
+        {{ with .Params.version }} · v{{ . }}{{ end }}
         {{ with .Params.categories -}}
           <div class="post-category">
             {{ range . -}}
@@ -22,7 +23,11 @@
           <span id="busuanzi_container_page_pv" class="more-meta"> {{ printf (T "pagePV") $valueSpan | safeHTML }} </span>
         {{- end }}
       </div>
-      <button class="print-pdf-button" type="button" onclick="window.print()" title="Print this post as a PDF">Print PDF</button>
+      <button class="print-pdf-button" type="button" onclick="window.print()">{{ T "printPDF" }}</button>
+      {{ partial "translations.html" . }}
+      {{ range .GetTerms "tags" }}
+        {{ if .Params.devlog }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+      {{ end }}
     </header>
 
     <!-- TOC -->

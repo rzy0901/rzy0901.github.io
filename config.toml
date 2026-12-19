@@ -20,6 +20,19 @@ disqusShortname = ""      # disqus_shortname
 googleAnalytics = ""      # UA-XXXXXXXX-X
 copyright = ""            # default: author.name ↓        # 默认为下面配置的author.name ↓
 
+[languages.en]
+  languageName = "English"
+  languageCode = "en"
+  weight = 1
+[languages.zh-cn]
+  languageName = "简体中文"
+  languageCode = "zh-CN"
+  weight = 2
+[languages.zh-tw]
+  languageName = "繁體中文"
+  languageCode = "zh-TW"
+  weight = 3
+
 [author]                  # essential                     # 必需
   name = "Zhenyu Ren"
 
@@ -111,7 +124,7 @@ copyright = ""            # default: author.name ↓        # 默认为下面配
 
   # Link custom CSS and JS assets
   #   (relative to /static/css and /static/js respectively)
-  customCSS = []
+  customCSS = ["translations.css"]
   customJS = []
 
   uglyURLs = false          # please keep same with uglyurls setting

@@ -1,6 +1,6 @@
 <div id="mobile-navbar" class="mobile-navbar">
   <div class="mobile-header-logo">
-    <a href="{{ "/" | relLangURL }}" class="logo">
+    <a href="{{ "/" | relURL }}" class="logo">
       {{- if .Site.Params.logoTitle -}}
       {{ .Site.Params.logoTitle }}
       {{- else -}}
@@ -21,7 +21,7 @@
 </div>
 <nav id="mobile-menu" class="mobile-menu slideout-menu">
   <ul class="mobile-menu-list">
-    {{ range .Site.Menus.main -}}
+    {{ range (index .Sites 0).Menus.main -}}
     <a href="{{ .URL | safeURL }}">
       <li class="mobile-menu-item">{{ .Name }}</li>
     </a>
