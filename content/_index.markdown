@@ -60,7 +60,8 @@ Emails:
 Recent Updates:
 
 <ul>
-    <li><em>2026-12-19</em> · I released <a href="https://threekingdoms.jinfinite.com.hk/"><strong>Embers of Han (汉末争锋)</strong></a>, my free Three Kingdoms RTS. Play solo, over LAN, or online. <a href="https://rzy0901.github.io/Three_Kingdoms_RTS/">GitHub Pages</a> (solo and LAN only). <a href="/post/embers-of-han/">Devlog</a> · <a href="/zh-cn/post/embers-of-han/" lang="zh-CN">简体中文</a> · <a href="/zh-tw/post/embers-of-han/" lang="zh-TW">繁體中文</a></li>
+    <li><em>2026-12-19</em> · I released <a href="https://threekingdoms.jinfinite.com.hk/"><strong>Embers of Han (汉末争锋)</strong></a>, my free Three Kingdoms RTS. Play solo, over LAN, or online. <a href="https://rzy0901.github.io/Three_Kingdoms_RTS/">GitHub Pages</a> (solo and LAN only).<br>
+    Read my first devlog, <a href="/post/embers-of-han/"><em>Embers of Han is live! From Hulao Pass to Red Cliffs</em></a> · <a href="/zh-cn/post/embers-of-han/" lang="zh-CN">简体中文</a> · <a href="/zh-tw/post/embers-of-han/" lang="zh-TW">繁體中文</a></li>
     <li> <em>2025-10-20</em>: I started my long-term weight loss campaign. (See <a href="/post/weight-tracker/">Weight Tracking Record</a> for details.) </li>
     <li> <em>2025-9-1</em>: I joined HKUST as a PhD student. </li>
     <li><em>2025-1-25</em>: I finished half a year internship at Huawei Technology.</li>
